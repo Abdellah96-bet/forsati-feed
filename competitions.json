@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-11-28",
- "total_competitions": 170,
- "total_posts": 2054,
+ "snapshot_date": "2026-11-29",
+ "total_competitions": 162,
+ "total_posts": 2041,
  "sources": "emploi-public.ma + recrutement.ofppt.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -104,46 +104,6 @@
    "reference": "RH 182/26",
    "note": "ADDED 2026-11-19: count verified directly from the official avis PDF on recrutement.ofppt.ma (offer 3872). | آخر أجل: منتصف الليل | التقديم عبر: recrutement.ofppt.ma",
    "source": "https://recrutement.ofppt.ma/offre/3872"
-  },
-  {
-   "title": "مستشار(ة) في التوجيه — Conseiller(ère) en Orientation",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 6,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "RH 179/26",
-   "note": "ADDED 2026-11-19: count verified directly from the official avis PDF on recrutement.ofppt.ma (offer 3869). | آخر أجل: منتصف الليل | التقديم عبر: recrutement.ofppt.ma",
-   "source": "https://recrutement.ofppt.ma/offre/3869"
-  },
-  {
-   "title": "رئيس قطب العمليات — Chef de pôle des Opérations",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "RH 180/26",
-   "note": "ADDED 2026-11-19: count verified directly from the official avis PDF on recrutement.ofppt.ma (offer 3870). التعيين: مراكش. | آخر أجل: منتصف الليل",
-   "source": "https://recrutement.ofppt.ma/offre/3870"
-  },
-  {
-   "title": "رئيس قطب الرقمي والذكاء الاصطناعي — Chef de pôle Digital et Intelligence Artificielle",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "RH 178/26",
-   "note": "ADDED 2026-11-19: count verified directly from the official avis PDF hosted on emploi-public.ma. التعيين: مراكش. (Detail page on recrutement.ofppt.ma returns a crawl glitch; verified via the emploi-public.ma-hosted avis + platform homepage listing.) | آخر أجل: منتصف الليل",
-   "source": "https://www.emploi-public.ma/fr/concours/download/arrete/d9ce7fcb-12f3-425b-99f7-e258f89285e5"
-  },
-  {
-   "title": "أستاذ محاضر بالمدرسة العليا للتكنولوجيا بالداخلة — المعلوميات",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": "2026-12-07",
-   "reference": null,
-   "note": "ADDED 2026-11-19: verified on emploi-public.ma list sweep. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a80237de-1bb0-4ab4-b9af-3d0984ba19bd"
   },
   {
    "title": "مطوّر Full Stack — AVIS DE RECRUTEMENT (01) DÉVELOPPEUR FULL STACK (H/F)",
@@ -406,16 +366,6 @@
    "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
   },
   {
-   "title": "أستاذ محاضر من الدرجة أ — المدرسة الوطنية العليا للفنون والمهن بمكناس (ENSAM) — Commerce et marketing",
-   "organiser": "جامعة مولاي إسماعيل - مكناس",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": "2026-12-07",
-   "reference": "C 44731/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 13 Nov 2026. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
    "title": "أستاذ محاضر — كلية الاقتصاد والتدبير بتارودانت — Mathématiques appliquées",
    "organiser": "جامعة ابن زهر - أكادير",
    "posts": 1,
@@ -463,16 +413,6 @@
    "exam_date": "2026-12-12",
    "reference": "C 44842/26",
    "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 20 Nov 2026. إعلانان منفصلان بنفس العنوان والتخصص (C 44843/26 و C 44842/26). | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر لفائدة المركز الوطني للبحث العلمي والتقني (CNRST)",
-   "organiser": "جامعة محمد الخامس",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": "2026-12-06",
-   "reference": "C 44695/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 12 Nov 2026. التخصص غير مذكور في صفحة البوابة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
    "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
   },
   {
@@ -1666,44 +1606,24 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9c32f98a-c3fa-493d-b4bc-f147495c215c"
   },
   {
-   "title": "مهندس في الأشغال المعمارية (رجل/امرأة)",
-   "organiser": "شركة المنشآت الرياضية للرباط - INSPORA",
+   "title": "تقني من الدرجة الثالثة - سلم 9 — كلية العلوم القانونية والسياسية بآسفي — Développement Informatique",
+   "organiser": "جامعة القاضي عياض",
    "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "C 44755/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 14 Nov 2026, missed by earlier sweeps; deadline TODAY 28 Nov 2026. توظيف بموجب عقد. Deposit: concouris.com/l/pqHnmD6.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/182599b2-d29b-4f0b-a4b5-a572598dfc96"
+   "deadline": "2026-12-13",
+   "exam_date": "2026-12-16",
+   "reference": "C 45018/26",
+   "note": "ADDED 2026-11-29: verified on emploi-public.ma detail page (live sweep + follow-up check 09:14 UTC); published 28 Nov 2026. Specialty: Développement Informatique — كلية العلوم القانونية والسياسية بآسفي. الإيداع الإلكتروني عبر recrutement.enssup.gov.ma. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
   },
   {
-   "title": "متصرف في الأنظمة والشبكات والأمن المعلوماتي (رجل/امرأة)",
-   "organiser": "شركة المنشآت الرياضية للرباط - INSPORA",
+   "title": "مهندس معماري",
+   "organiser": "الوكالة الحضرية لوادي الذهب أوسرد",
    "posts": 1,
-   "deadline": "2026-11-28",
+   "deadline": "2026-11-30T16:30",
    "exam_date": null,
-   "reference": "C 44756/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 14 Nov 2026, missed by earlier sweeps; deadline TODAY 28 Nov 2026. توظيف بموجب عقد. Deposit: concouris.com/l/Exj85jW.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/931ca6b6-f55a-4940-b75a-29221c8a6947"
-  },
-  {
-   "title": "إطار في الموارد البشرية (رجل/امرأة)",
-   "organiser": "شركة المنشآت الرياضية للرباط - INSPORA",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "C 44757/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 14 Nov 2026, missed by earlier sweeps; deadline TODAY 28 Nov 2026. توظيف بموجب عقد. Deposit: concouris.com/l/evnmCNC.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/852b5339-b55a-4b21-b6cf-729907a8e15b"
-  },
-  {
-   "title": "إطار في الخزينة (رجل/امرأة)",
-   "organiser": "شركة المنشآت الرياضية للرباط - INSPORA",
-   "posts": 1,
-   "deadline": "2026-11-28",
-   "exam_date": null,
-   "reference": "C 44758/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 14 Nov 2026, missed by earlier sweeps; deadline TODAY 28 Nov 2026. توظيف بموجب عقد. Deposit: concouris.com/l/HexQ6mm.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e23e4254-a36a-45e0-bd75-f3f062080744"
+   "reference": "C 44734/26",
+   "note": "ADDED 2026-11-29: verified on emploi-public.ma detail page (live sweep); published 13 Nov 2026. Missed by earlier sweeps; found in the 2026-11-29 sweep via the homepage 'آخر فرصة' carousel. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7a067110-eb46-4c15-b12f-bfff189a431c"
   }
  ]
 }
