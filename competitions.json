@@ -1,50 +1,10 @@
 {
- "snapshot_date": "2026-12-02",
- "total_competitions": 185,
- "total_posts": 2502,
+ "snapshot_date": "2026-12-03",
+ "total_competitions": 192,
+ "total_posts": 2406,
  "sources": "emploi-public.ma + recrutement.ofppt.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
-  {
-   "title": "محرر قضائي من الدرجة الرابعة — سلم 8",
-   "organiser": "وزارة العدل",
-   "posts": 90,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2027-01-31",
-   "reference": "C 44744/26",
-   "note": "دبلوم التقني فقط (40 كتابة إدارية/تدبير + 50 ميكانيك/سياقة)، وليست بالإجازة",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "محرر قضائي من الدرجة الثالثة — سلم 9",
-   "organiser": "وزارة العدل",
-   "posts": 30,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2027-01-31",
-   "reference": "C 44743/26",
-   "note": "تخصصات الهندسة المدنية/الأشغال الكبرى/الكهرباء؛ تحققت 2026-11-18 من صفحة قائمة المباريات الرسمية بعد أن كانت غير متحققة 2026-11-17 | المرجع C 44743/26 تحقق من صفحة التفاصيل الرسمية في مسح 2026-11-30.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f13bac44-60cc-4ed5-897a-905111afbeb2"
-  },
-  {
-   "title": "منتذب قضائي من الدرجة الثالثة — سلم 10",
-   "organiser": "وزارة العدل",
-   "posts": 30,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2027-01-17",
-   "reference": "C 44742/26",
-   "note": " | المرجع C 44742/26 تحقق من صفحة التفاصيل الرسمية في مسح 2026-11-26 (نُشر 13 نونبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "منتذب قضائي من الدرجة الثانية — سلم 11",
-   "organiser": "وزارة العدل",
-   "posts": 100,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2027-01-31",
-   "reference": "C 44741/26",
-   "note": " | المرجع C 44741/26 تحقق من صفحة التفاصيل الرسمية في مسح 2026-11-26 (نُشر 13 نونبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
   {
    "title": "أستاذ محاضر من الدرجة أ — سلم 11",
    "organiser": "المندوبية السامية للتخطيط",
@@ -66,26 +26,6 @@
    "source": "https://www.emploi-public.ma/ar/"
   },
   {
-   "title": "مسير(ة) داخلية — Gestionnaire d'Internat",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 20,
-   "deadline": "2026-12-02",
-   "exam_date": null,
-   "reference": "RH 181/26",
-   "note": "ADDED 2026-11-19: count verified directly from the official avis PDF on recrutement.ofppt.ma (offer 3871). | آخر أجل: منتصف الليل | التقديم عبر: recrutement.ofppt.ma | التفصيل: 10 داخليات إناث + 10 داخليات ذكور",
-   "source": "https://recrutement.ofppt.ma/offre/3871"
-  },
-  {
-   "title": "طباخ(ة) داخلية — Cuisinier d'Internat",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 4,
-   "deadline": "2026-12-02",
-   "exam_date": null,
-   "reference": "RH 182/26",
-   "note": "ADDED 2026-11-19: count verified directly from the official avis PDF on recrutement.ofppt.ma (offer 3872). | آخر أجل: منتصف الليل | التقديم عبر: recrutement.ofppt.ma",
-   "source": "https://recrutement.ofppt.ma/offre/3872"
-  },
-  {
    "title": "مطوّر Full Stack — AVIS DE RECRUTEMENT (01) DÉVELOPPEUR FULL STACK (H/F)",
    "organiser": "مجموعة العمران (Groupe Al Omrane) — هولدينغ العمران الرباط",
    "posts": 1,
@@ -94,36 +34,6 @@
    "reference": "C 44837/26",
    "note": "ADDED 2026-11-20: verified on emploi-public.ma homepage/detail page; published 20 Nov 2026. الإيداع الإلكتروني عبر alomrane.gov.ma. لا تاريخ كتابي مذكور في صفحة البوابة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f0af93c8-8b8b-496e-a496-598ee55bcba7"
-  },
-  {
-   "title": "أستاذ محاضر لفائدة المدرسة الوطنية للتجارة والتسيير بالجديدة — Droit privé en langue française",
-   "organiser": "جامعة شعيب الدكالي - الجديدة",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": null,
-   "reference": "C 44767/26",
-   "note": "ADDED 2026-11-20: verified on emploi-public.ma detail page; published 16 Nov 2026. لا تاريخ كتابي مذكور في صفحة البوابة. (صفا ENCG المتوقعان — إحصائيات واقتصاد قياس؛ احتمالات ورياضيات مالية — لم يظهرا كإعلانين منفصلين على البوابة.) | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6f8db9e4-b705-4ebc-91ca-8627066bf393"
-  },
-  {
-   "title": "متصرف من الدرجة الثانية — سلم 11 — تخصص Comptabilité Contrôle et Audit — رئاسة الجامعة",
-   "organiser": "جامعة سيدي محمد بن عبد الله - فاس",
-   "posts": 1,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2026-12-09",
-   "reference": "C 44788/26",
-   "note": "ADDED 2026-11-21: verified on emploi-public.ma detail page; published 17 Nov 2026. | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/66228efc-6b6a-44e5-98a4-5da01a707d52"
-  },
-  {
-   "title": "تقني من الدرجة الثالثة — سلم 9 — Infographie, Installation et maintenance biomédicale, infrastructure digitale, Office Manager, Informatique",
-   "organiser": "جامعة سيدي محمد بن عبد الله - فاس",
-   "posts": 7,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2026-12-09",
-   "reference": "C 44785/26",
-   "note": "ADDED 2026-11-21: verified on emploi-public.ma detail page; published 17 Nov 2026. إعلان واحد بـ7 مناصب. | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0da224a6-5adb-4fdd-a46b-f8c02d973b75"
   },
   {
    "title": "أستاذ محاضر من الدرجة أ — كلية العلوم والتقنيات بفاس — Génie Civil, Géologie, Probabilités & Statistiques",
@@ -156,26 +66,6 @@
    "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
   },
   {
-   "title": "أستاذ محاضر من الدرجة أ — المدرسة الوطنية للعلوم التطبيقية بفاس — L'intelligence Artificielle & Cybersécurité",
-   "organiser": "جامعة سيدي محمد بن عبد الله - فاس",
-   "posts": 1,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2026-12-10",
-   "reference": "C 44796/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر من الدرجة أ — كلية الشريعة بفاس — الفقه وأصوله",
-   "organiser": "جامعة سيدي محمد بن عبد الله - فاس",
-   "posts": 1,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2026-12-10",
-   "reference": "C 44811/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
    "title": "أستاذ محاضر لفائدة كلية الآداب والعلوم الإنسانية بوجدة — علم الاجتماع والأنثروبولوجيا",
    "organiser": "جامعة محمد الأول - وجدة",
    "posts": 1,
@@ -184,116 +74,6 @@
    "reference": "C 44825/26",
    "note": "ADDED 2026-11-21: verified on emploi-public.ma detail page; published 18 Nov 2026. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/325ec648-bb74-4bda-a34e-a6064ed54df1"
-  },
-  {
-   "title": "أستاذ محاضر — كلية العلوم القانونية والاقتصادية والاجتماعية بالحسيمة — Droit privé en langue arabe — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44810/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة (10 دجنبر 2026)؛ صفحة التفاصيل لا تعرض حقل تاريخ منفصل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — كلية العلوم القانونية والاقتصادية والاجتماعية بالحسيمة — Droit public en langue arabe — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44809/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — المدرسة العليا للتكنولوجيا بالحسيمة — Communication en français — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44808/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — المدرسة الوطنية للتجارة والتسيير بالحسيمة — Sciences Economiques et Gestion — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44807/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — المدرسة الوطنية للعلوم التطبيقية بالحسيمة — Informatique — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44806/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — الكلية المتعددة التخصصات بالعرائش — Chimie Physique — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44805/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — الكلية المتعددة التخصصات بالعرائش — Energétiques — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44804/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — الكلية المتعددة التخصصات بالعرائش — Physique des Matériaux — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44803/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — المدرسة العليا للتكنولوجيا بتطوان — Informatique — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44801/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — كلية العلوم القانونية والاقتصادية والاجتماعية بتطوان — Sciences de Gestion — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02T16:30",
-   "exam_date": "2026-12-10",
-   "reference": "C 44799/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
-  },
-  {
-   "title": "أستاذ محاضر — كلية الآداب والعلوم الإنسانية بتطوان — التاريخ القديم — دورة 10 دجنبر 2026",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-02",
-   "exam_date": "2026-12-10",
-   "reference": "C 44797/26",
-   "note": "ADDED 2026-11-21: detail page verified by browser sweep 2026-11-21; published 17 Nov 2026. تاريخ الكتابي من عنوان الدورة. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/قائمة-المباريات"
   },
   {
    "title": "أستاذ محاضر من الدرجة أ — جامعة مولاي إسماعيل بمكناس — Génie mécanique",
@@ -1277,16 +1057,6 @@
   },
   {
    "title": "تقني من الدرجة الرابعة - سلم 8",
-   "organiser": "جماعة ميسور - إقليم بولمان",
-   "posts": 7,
-   "deadline": "2026-12-18T16:30",
-   "exam_date": "2027-01-10",
-   "reference": "C 44995/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d5644b13-1291-4ab3-9d6f-fe5f4641f911"
-  },
-  {
-   "title": "تقني من الدرجة الرابعة - سلم 8",
    "organiser": "جماعة تالزمت - إقليم بولمان",
    "posts": 2,
    "deadline": "2026-12-15T16:30",
@@ -1854,6 +1624,306 @@
    "reference": "C 45049/26",
    "note": "ADDED 2026-12-02: verified on emploi-public.ma detail page (live sweep); published 1 Dec 2026.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9b1ede48-ffed-4dde-b266-e4ff4f7ef877"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9 — كلية العلوم بأكادير — Audiovisuel",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-20",
+   "reference": "C 45101/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/05930fb5-9769-473b-b7af-a25f8704ad8a"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9 — Informatique — السمارة",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-20",
+   "reference": "C 45100/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/442c54e3-50c8-46e9-a25e-203ae0ac9c0c"
+  },
+  {
+   "title": "رئيس وحدة اللوجستيك",
+   "organiser": "تمويلكم",
+   "posts": 1,
+   "deadline": "2026-12-17T16:30",
+   "exam_date": null,
+   "reference": "C 45099/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | توظيف بموجب عقد؛ إيداع ورقي؛ لا تاريخ كتابي معروض",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b7d17787-2a09-41b3-9cd3-6ea8ef67c0c8"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9 — Gestion des entreprises — رئاسة الجامعة بأكادير",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-20",
+   "reference": "C 45095/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/920e191b-f0ff-4026-9b52-7d59fb73cea6"
+  },
+  {
+   "title": "متصرف من الدرجة الثالثة - سلم 10 — Physique — كلية العلوم بأكادير",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-20",
+   "reference": "C 45093/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/db9ff4e9-c0e2-49d9-a850-9f3d6dcc3a0a"
+  },
+  {
+   "title": "متصرف من الدرجة الثانية - سلم 11 — Informatique — كلية العلوم القانونية والاقتصادية والاجتماعية بأكادير",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-20",
+   "reference": "C 45090/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9f97038c-e309-4c44-9e25-bab7eed1377b"
+  },
+  {
+   "title": "أستاذ محاضر — كلية العلوم بأكادير — Microbiologie, biotechnologies et environnement",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-18",
+   "exam_date": "2026-12-22",
+   "reference": "C 45089/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/66a48751-e4ad-47dd-b0b8-1d3b98bd07ce"
+  },
+  {
+   "title": "أستاذ محاضر — المدرسة الوطنية العليا للذكاء الاصطناعي وعلوم البيانات بتارودانت — Informatique / Cloud Computing et réseaux",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-18",
+   "exam_date": "2026-12-22",
+   "reference": "C 45088/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/539b1f9b-6b6a-4b01-b0ae-6f1d6584b27b"
+  },
+  {
+   "title": "أستاذ محاضر — كلية العلوم القانونية والاقتصادية والاجتماعية بطنجة — القانون العام (دورة 22 دجنبر 2026)",
+   "organiser": "جامعة عبد المالك السعدي - تطوان",
+   "posts": 1,
+   "deadline": "2026-12-17",
+   "exam_date": "2026-12-22",
+   "reference": "C 45087/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | تاريخ الدورة مذكور في العنوان (دورة 22 دجنبر 2026)؛ لا حقل منفصل لتاريخ الكتابي في صفحة التفاصيل | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/31a9d0e5-42a0-41a3-aaa7-200d88e9c2a2"
+  },
+  {
+   "title": "أستاذ محاضر — Arts et cinéma — تارودانت",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-18",
+   "exam_date": "2026-12-22",
+   "reference": "C 45084/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0813cd2a-c2e4-4bf9-b663-0e81a1b6776d"
+  },
+  {
+   "title": "أستاذ محاضر — رئاسة الجامعة بأكادير — Biotechnologie microbienne et agroalimentaires",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-18",
+   "exam_date": "2026-12-22",
+   "reference": "C 45079/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/aa10fc3a-864e-40d6-a4e9-61789d7ece1c"
+  },
+  {
+   "title": "أستاذ محاضر — أيت ملول — القانون الخاص بالعربية",
+   "organiser": "جامعة ابن زهر - أكادير",
+   "posts": 1,
+   "deadline": "2026-12-18",
+   "exam_date": "2026-12-22",
+   "reference": "C 45074/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/dc0d7553-6696-4153-8ef9-90c8f09df932"
+  },
+  {
+   "title": "مهندس صيانة البنيات التحتية",
+   "organiser": "شركة الدار البيضاء للنقل",
+   "posts": 1,
+   "deadline": "2026-12-16T16:00",
+   "exam_date": null,
+   "reference": "C 45072/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | لا تاريخ كتابي معروض",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/2b0292b9-c4f6-4f63-aa02-5fbfa8abc462"
+  },
+  {
+   "title": "صيدلي من الدرجة الأولى - سلم 11",
+   "organiser": "المركز الاستشفائي الجامعي محمد السادس - وجدة",
+   "posts": 4,
+   "deadline": "2026-12-17T16:00",
+   "exam_date": "2026-12-27",
+   "reference": "C 45071/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f49534aa-5ffd-4860-ad2e-6e12663a745b"
+  },
+  {
+   "title": "ممرض من الدرجة الأولى - سلم 10",
+   "organiser": "المركز الاستشفائي الجامعي محمد السادس - وجدة",
+   "posts": 76,
+   "deadline": "2026-12-17T16:00",
+   "exam_date": "2026-12-27",
+   "reference": "C 45070/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3928ec0a-3b8e-4b77-bbbe-e5642ad75490"
+  },
+  {
+   "title": "طبيب من الدرجة الأولى - سلم 11",
+   "organiser": "المركز الاستشفائي الجامعي محمد السادس - وجدة",
+   "posts": 1,
+   "deadline": "2026-12-17T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45069/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f25c2752-0aac-4269-874b-397fe8009713"
+  },
+  {
+   "title": "تقني الصحة من الدرجة الأولى - سلم 10",
+   "organiser": "المجلس الإقليمي لكلميم",
+   "posts": 6,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45106/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/aba81e4b-9e44-4c94-b181-7a079a1d6cae"
+  },
+  {
+   "title": "طبيب بيطري من الدرجة الأولى - سلم 11",
+   "organiser": "المجلس الإقليمي لكلميم",
+   "posts": 6,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45104/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/22bf08b2-2657-490e-8dbb-8244b032c7d6"
+  },
+  {
+   "title": "طبيب من الدرجة الأولى - سلم 11",
+   "organiser": "المجلس الإقليمي لكلميم",
+   "posts": 12,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45103/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/c0db4e78-4c67-4351-92ee-15fb9fb11592"
+  },
+  {
+   "title": "تقني الصحة من الدرجة الأولى - سلم 10",
+   "organiser": "المجلس الإقليمي لبني ملال",
+   "posts": 13,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45098/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/071e2e4e-19ac-4512-98bf-5429b8852530"
+  },
+  {
+   "title": "طبيب بيطري من الدرجة الأولى - سلم 11",
+   "organiser": "المجلس الإقليمي لبني ملال",
+   "posts": 12,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45097/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/afbd568a-1c90-4455-af8d-58b03524f69b"
+  },
+  {
+   "title": "طبيب من الدرجة الأولى - سلم 11",
+   "organiser": "المجلس الإقليمي لبني ملال",
+   "posts": 23,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": null,
+   "reference": "C 45096/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | تاريخ الكتابي معروض في البوابة 27 دجنبر 2027 — يبدو خطأ مطبعيًا لأن باقي إعلانات نفس الدفعة تعرض 27 دجنبر 2026؛ لم يُعتمد التاريخ",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e3caba60-cf74-426e-8a56-296184c32ba2"
+  },
+  {
+   "title": "ممرض من الدرجة الأولى - سلم 10 — ممرض متعدد الاختصاصات / صحة الأسرة والصحة الجماعاتية",
+   "organiser": "المجلس الإقليمي لبني ملال",
+   "posts": 15,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2026-12-27",
+   "reference": "C 45094/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a86dc1b5-db0d-472a-aab9-fe47f598c900"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "عمالة مراكش - مقاطعة الواد",
+   "posts": 3,
+   "deadline": "2026-12-18T16:30",
+   "exam_date": "2027-01-24",
+   "reference": "C 45086/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/06ba9bc1-7231-4cf7-a907-7f37c14bc48e"
+  },
+  {
+   "title": "تقني من الدرجة الرابعة - سلم 8",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 12,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45082/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/bf67deac-58c6-4734-980b-cf04d6f0eba5"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 7,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45080/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e7120ec8-6097-4512-8423-6fe1db2cb673"
+  },
+  {
+   "title": "تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 1,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45078/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/4c9e7d35-0fb4-4d30-9151-0d492a3f35d9"
+  },
+  {
+   "title": "مهندس دولة من الدرجة الأولى - سلم 11 — الهندسة المدنية",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 1,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45076/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0726f857-3d37-4986-b956-925d4a2104fa"
+  },
+  {
+   "title": "مهندس معماري من الدرجة الأولى - سلم 11",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 1,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45075/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6a762f62-ff57-4602-b09e-c125a3ead408"
+  },
+  {
+   "title": "طبيب من الدرجة الأولى - سلم 11 — الطب العام",
+   "organiser": "مقاطعة المشور القصبة - مراكش",
+   "posts": 1,
+   "deadline": "2026-12-25T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45073/26",
+   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a6fddf13-3d00-44f4-945a-ce29f03fc350"
   }
  ]
 }
