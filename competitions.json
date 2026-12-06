@@ -1,8 +1,8 @@
 {
  "snapshot_date": "2026-12-06",
- "total_competitions": 236,
- "total_posts": 2778,
- "sources": "emploi-public.ma + recrutement.ofppt.ma — مواقع رسمية فقط",
+ "total_competitions": 237,
+ "total_posts": 2779,
+ "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
   {
@@ -2364,6 +2364,16 @@
    "reference": "C 44872/26",
    "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 23 Nov 2026 — missed in earlier sweeps. توظيف نظامي؛ التخصص: هندسة الهيدروليك والبيئة / هندسة العمليات والبيئة / علم الأحياء المائية؛ منصب بجهة الدارالبيضاء-سطات ومنصب بجهة الرباط-سلا-القنيطرة. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: emploi.lpee.ma",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b"
+  },
+  {
+   "title": "إعلان توظيف (01) رئيس مشاريع (F/H) — شركة العمران الجنوب",
+   "organiser": "مجموعة العمران (Groupe Al Omrane) — شركة العمران الجنوب",
+   "posts": 1,
+   "deadline": "2026-12-06",
+   "exam_date": null,
+   "reference": "ALOM-2026-CDP-JANOUB",
+   "note": "ADDED 2026-12-06 (multi-source): verified on the official Al Omrane careers page — avis (01) CHEF DE PROJETS, Societe Al Omrane Al Janoub; deadline 06/12/2026 per the official avis. NOT published on emploi-public.ma (absent from the feed after the 2026-12-05 and 2026-12-06 portal sweeps) — added from the organiser's own site. توظيف تعاقدي؛ مهندس دولة (هندسة مدنية / طبوغرافيا / هندسة قروية / هيدروليك أو بيئة) + 5 سنوات خبرة. لا تاريخ كتابي مذكور في الإعلان؛ الاستدعاء بالبريد الإلكتروني. | آخر أجل: الساعة غير محددة في الإعلان | التقديم عبر: alomrane.gov.ma (بوابة العمران)",
+   "source": "https://www.alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-chef-de-projets-h-f-a-la-societe-al-omrane-al-janoub5"
   }
  ]
 }
