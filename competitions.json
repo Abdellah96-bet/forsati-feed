@@ -1,7 +1,7 @@
 {
-  "snapshot_date": "2026-12-07",
-  "total_competitions": 236,
-  "total_posts": 2776,
+  "snapshot_date": "2026-12-08",
+  "total_competitions": 255,
+  "total_posts": 2890,
   "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
   "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
   "competitions": [
@@ -2316,26 +2316,6 @@
       "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6f3815e9-fd4d-483a-b2fd-aefa2b3c371d"
     },
     {
-      "title": "مباريات التوظيف : منصبان (مهندس رئيس مشروع في البيئة وسائق)",
-      "organiser": "المختبر العمومي للتجارب والدراسات (LPEE)",
-      "posts": 2,
-      "deadline": "2026-12-07",
-      "exam_date": null,
-      "reference": "C 44872/26",
-      "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 23 Nov 2026 — missed in earlier sweeps. توظيف نظامي؛ التخصص: هندسة الهيدروليك والبيئة / هندسة العمليات والبيئة / علم الأحياء المائية؛ منصب بجهة الدارالبيضاء-سطات ومنصب بجهة الرباط-سلا-القنيطرة. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: emploi.lpee.ma",
-      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9369b688-ddf8-4b7f-83d8-f2d5e22b6a5b"
-    },
-    {
-      "title": "تقني أو تقني متخصص في المحاسبة أو تدبير المقاولات",
-      "organiser": "الوكالة الحضرية لمكناس",
-      "posts": 1,
-      "deadline": "2026-12-07",
-      "exam_date": "2026-12-16",
-      "reference": "C 44840/26",
-      "note": "ADDED 2026-12-07: verified on emploi-public.ma detail page (live sweep); published 20 Nov 2026. Missed by earlier sweeps; found via homepage 'آخر فرصة' carousel. توظيف نظامي. | آخر أجل: الساعة غير محددة في البوابة",
-      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b8e9bbeb-a831-4461-aaf6-5711ce8ad183"
-    },
-    {
       "title": "عون صيانة العشب الرياضي",
       "organiser": "الشركة الوطنية لإنجاز وتدبير المنشآت الرياضية",
       "posts": 5,
@@ -2364,6 +2344,216 @@
       "reference": "RH 185/26",
       "note": "ADDED 2026-12-07: verified from the official Avis PDF on recrutement.ofppt.ma (Nombre de Poste: 01; deadline 19 Dec 2026 at midnight). Affectation: Direction de la Communication, Siège OFPPT, Casablanca. Portal C reference not yet confirmed — dedup check in next sweep; if found on emploi-public.ma, replace with the C-ref entry. | التقديم عبر: recrutement.ofppt.ma",
       "source": "https://recrutement.ofppt.ma/offre/3875"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur en construction métallique (RH 192/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45211/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/ddc83ce1-9858-42ef-b179-ed6e9e8b1b2d"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur en Piquage montage (RH 193/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45212/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/366e0e7b-2b1d-4a51-8211-c1cd49c30540"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur en gestion de production & méthodes (RH 194/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45213/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/35ef6e92-f5f4-414b-9542-f8e1911003db"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur dans les métiers du froid industriel et commercial (RH 195/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 2,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45214/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b0f0e409-bd68-4366-a51d-17a9182e87ff"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur en Agroalimentaire (RH 196/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45215/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1b118383-6f4c-4dbf-bdb2-6d0ef074d55b"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur en Arts Culinaires (RH 197/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45216/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/63c98b7f-f148-4293-81a0-329247206e03"
+    },
+    {
+      "title": "مباراة لتوظيف (Formateur Animateur « Management Touristique » (RH 198/2026))",
+      "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
+      "posts": 1,
+      "deadline": "2026-12-23",
+      "exam_date": null,
+      "reference": "C 45217/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d2e50d3b-1e7f-4da8-a052-dc888e6ae58d"
+    },
+    {
+      "title": "مستشار الهاتف",
+      "organiser": "أطلس اون لاين/ الخطوط الملكية المغربية",
+      "posts": 50,
+      "deadline": "2026-12-21T16:30",
+      "exam_date": null,
+      "reference": "C 45227/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف بموجب عقد؛ لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9521feab-a07a-44d6-bd78-25eabf2bc6be"
+    },
+    {
+      "title": "مباراة لتوظيف - (01) تقني تخصص: تسيير المقاولات",
+      "organiser": "الوكالة الحضرية لتارودانت",
+      "posts": 1,
+      "deadline": "2026-12-31T16:30",
+      "exam_date": null,
+      "reference": "C 45233/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1b723a4a-563a-4045-8954-354e2c1618c8"
+    },
+    {
+      "title": "مباراة لتوظيف - (01) تقني تخصص: التعمير والهندسة المعمارية",
+      "organiser": "الوكالة الحضرية لتارودانت",
+      "posts": 1,
+      "deadline": "2026-12-31T16:30",
+      "exam_date": null,
+      "reference": "C 45232/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/bf292856-43c9-4b1b-810c-07788019871c"
+    },
+    {
+      "title": "تقني الصحة من الدرجة الأولى - سلم 10",
+      "organiser": "إقليم وادي الذهب - المجلس الإقليمي",
+      "posts": 4,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45229/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الصحة والبيئة. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/ba2f0682-46eb-4642-95de-c95c4ab8cad5"
+    },
+    {
+      "title": "طبيب بيطري من الدرجة الأولى - سلم 11",
+      "organiser": "إقليم وادي الذهب - المجلس الإقليمي",
+      "posts": 3,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45228/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الطب البيطري. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/2ee6b4b8-7c35-4722-b58a-2cb38a0e0148"
+    },
+    {
+      "title": "طبيب من الدرجة الأولى - سلم 11",
+      "organiser": "إقليم وادي الذهب - المجلس الإقليمي",
+      "posts": 8,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45226/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الطب العام. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/815df619-b59d-4c1f-ba9f-d53d0d0df021"
+    },
+    {
+      "title": "تقني من الدرجة الرابعة - سلم 8",
+      "organiser": "جماعة أولاد امبارك، إقليم الصويرة",
+      "posts": 1,
+      "deadline": "2026-12-25T16:30",
+      "exam_date": "2027-01-10",
+      "reference": "C 45225/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: كهرباء الصيانة الصناعية.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/8119b3d7-bb99-4f97-8fe0-10f133d8954c"
+    },
+    {
+      "title": "تقني الصحة من الدرجة الأولى - سلم 10",
+      "organiser": "إقليم طنجة أصيلة - المجلس الإقليمي",
+      "posts": 1,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45223/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الصحة والبيئة. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e41fce33-5746-4d6b-96c2-fa2ea9c39721"
+    },
+    {
+      "title": "ممرض من الدرجة الأولى - سلم 10",
+      "organiser": "إقليم طنجة أصيلة - المجلس الإقليمي",
+      "posts": 11,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45222/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: ممرض متعدد التخصصات / صحة الأسرة والمجتمع. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/14491214-2eeb-4548-86a4-71d75d76d0a5"
+    },
+    {
+      "title": "طبيب بيطري من الدرجة الأولى - سلم 11",
+      "organiser": "إقليم طنجة أصيلة - المجلس الإقليمي",
+      "posts": 3,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45221/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الطب البيطري. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/73f35205-9ce7-46e8-91e4-234cbdb7c8c0"
+    },
+    {
+      "title": "طبيب من الدرجة الأولى - سلم 11",
+      "organiser": "إقليم طنجة أصيلة - المجلس الإقليمي",
+      "posts": 20,
+      "deadline": "2026-12-22T16:30",
+      "exam_date": "2026-12-27",
+      "reference": "C 45220/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. Specialty: الطب العام. مباراة مشتركة بموجب المقرر المشترك رقم 01 بتاريخ 7 دجنبر 2026.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9172417b-3fa6-4d9b-a42c-b05ab3ac48c6"
+    },
+    {
+      "title": "تقني تيار قوي",
+      "organiser": "Tangier Sports Facilities Company",
+      "posts": 2,
+      "deadline": "2026-12-08",
+      "exam_date": null,
+      "reference": "C 44889/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 24 Nov 2026 — missed by earlier sweeps, found via homepage 'آخر فرصة' carousel. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7ba78629-d145-41b6-b873-e1202bf0e3be"
+    },
+    {
+      "title": "تقني التيار الخفيف والوسائط المتعددة",
+      "organiser": "Tangier Sports Facilities Company",
+      "posts": 2,
+      "deadline": "2026-12-08",
+      "exam_date": null,
+      "reference": "C 44893/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 24 Nov 2026 — missed by earlier sweeps, found via homepage 'آخر فرصة' carousel. | آخر أجل: الساعة غير محددة في البوابة",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/aa5a7bf0-c8ed-4221-bff0-de210c2b0d44"
+    },
+    {
+      "title": "متصرف من الدرجة الثالثة - سلم 10",
+      "organiser": "غرفة الصناعة التقليدية لجهة كلميم واد نون",
+      "posts": 2,
+      "deadline": "2026-12-09T16:00",
+      "exam_date": "2026-12-13",
+      "reference": "C 44860/26",
+      "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 23 Nov 2026 — missed by earlier sweeps, found via homepage 'آخر فرصة' carousel.",
+      "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d20acfea-e336-407e-be71-3c25dadf34da"
     }
   ]
 }
