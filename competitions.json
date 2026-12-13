@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-12",
- "total_competitions": 239,
- "total_posts": 2549,
+ "snapshot_date": "2026-12-13",
+ "total_competitions": 229,
+ "total_posts": 2539,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -356,26 +356,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e830d906-5b81-4016-877d-1014dbbc48be"
   },
   {
-   "title": "أستاذ محاضر بكلية العلوم القانونية و السياسية بأيت ملول تخصص القانون العام بالعربية",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44965/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: القانون العام بالعربية. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/8df273a1-db4b-4949-a8dc-efa0deae0da0"
-  },
-  {
-   "title": "أستاذ محاضر لفائدة المدرسة العليا للتكنولوجيا الناظور",
-   "organiser": "جامعة محمد الأول - وجدة",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44964/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Management Digital. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/2f21538a-a8b8-4f99-b086-c4786fe62ecb"
-  },
-  {
    "title": "إطار المشتريات و الوسائل العامة",
    "organiser": "بورتنيت ش.م فرع الوكالة الوطنية للموانئ",
    "posts": 1,
@@ -384,56 +364,6 @@
    "reference": "C 44989/26",
    "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. توظيف بموجب عقد؛ لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7ff9a694-22c6-43fc-80ec-c5c23da51529"
-  },
-  {
-   "title": "أستاذ محاضر بمعهد مهن الرياضة بأكادير تخصص Langues - Français",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44971/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Langues - Français. توظيف نظامي. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e5f5f201-25c8-4872-a1a4-d4f4c0371ad9"
-  },
-  {
-   "title": "أستاذ محاضر بكلية العلوم و التقنيات بكلميم Informatique, Réseaux et Sécurité Informatique",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44970/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Informatique, Réseaux et Sécurité Informatique. توظيف نظامي. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/5b04d48a-fc64-4b3c-8368-971ac881c580"
-  },
-  {
-   "title": "أستاذ محاضر بكلية الاقتصاد والتدبير بتزنيت تخصص Economie et gestion",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44969/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Economie et gestion. توظيف نظامي. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/372f4786-2f3a-40a6-9c36-05f8f02c0060"
-  },
-  {
-   "title": "أستاذ محاضر بالمدرسة العليا للتكنولوجيا بالداخلة تخصص Informatique",
-   "organiser": "جامعة ابن زهر - أكادير",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44967/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Informatique. توظيف بموجب عقد (بخلاف باقي مناصب ابن زهر). | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9c3a6483-248d-4aa2-af87-b4cbd0cc838f"
-  },
-  {
-   "title": "أستاذ محاضر لفائدة المدرسة العليا للتربية والتكوين وجدة",
-   "organiser": "جامعة محمد الأول - وجدة",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44966/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. Specialty: Hydrogéologie. توظيف نظامي. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9533bf08-01f6-43d8-a4ec-22554f0dc3e3"
   },
   {
    "title": "تقني من الدرجة الرابعة - سلم 8",
@@ -516,16 +446,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1590b95f-0f1f-4a26-adcc-4a8fd67eba9f"
   },
   {
-   "title": "أستاذ محاضر لفائدة المدرسة العليا للتربية والتكوين وجدة — Physique",
-   "organiser": "جامعة محمد الأول - وجدة",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": "2026-12-18",
-   "reference": "C 44996/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026. Specialty: Physique. Deposit: recrutement.enssup.gov.ma.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a85ded0c-df8c-4beb-be8f-ea0d420f104d"
-  },
-  {
    "title": "كاتبة",
    "organiser": "الوكالة الحضرية للعرائش",
    "posts": 1,
@@ -574,26 +494,6 @@
    "reference": "C 45018/26",
    "note": "ADDED 2026-11-29: verified on emploi-public.ma detail page (live sweep + follow-up check 09:14 UTC); published 28 Nov 2026. Specialty: Développement Informatique — كلية العلوم القانونية والسياسية بآسفي. الإيداع الإلكتروني عبر recrutement.enssup.gov.ma. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
-  },
-  {
-   "title": "مسؤول/مسؤولة علاقات صحفية وإعلامية — هولدينغ العمران الرباط",
-   "organiser": "مجموعة العمران (Groupe Al Omrane) — هولدينغ العمران الرباط",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": null,
-   "reference": "C 44992/26",
-   "note": "ADDED 2026-11-30: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/342b15da-7895-45ba-b122-5a52a83cde9d"
-  },
-  {
-   "title": "مدير محتوى: المحتوى التحريري والرقمي (F/H) — هولدينغ العمران الرباط",
-   "organiser": "مجموعة العمران (Groupe Al Omrane) — هولدينغ العمران الرباط",
-   "posts": 1,
-   "deadline": "2026-12-12",
-   "exam_date": null,
-   "reference": "C 44991/26",
-   "note": "ADDED 2026-11-30: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/42756640-cd08-4d23-8033-9afa02a2dcac"
   },
   {
    "title": "متصرف من الدرجة الثالثة — سلم 10",
@@ -2166,13 +2066,13 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1cb26eb4-4777-4192-8603-d8bf0b1007af"
   },
   {
-   "title": "مهندس دولة تخصص الهندسة المدنية",
+   "title": "إشعار توظيف (02) تقنيين متخصصين في الهندسة المدنية (F/H) لشركة العمران الرباط سلا القنيطرة",
    "organiser": "مجموعة التهيئة العمران",
    "posts": 2,
    "deadline": "2026-12-26",
    "exam_date": null,
    "reference": "C 45267/26",
-   "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 11 Dec 2026. Specialty: الهندسة المدنية. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
+   "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 11 Dec 2026. Specialty: الهندسة المدنية. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma | تصحيح 2026-12-13: عنوان صفحة التفاصيل حرفيًا «إشعار توظيف (02) تقنيين متخصصين في الهندسة المدنية» وعدد المناصب «2» — العنوان السابق «مهندس دولة» كان خطأ. إعلان العمران الرسمي يؤكد (02) Techniciens Génie Civil، تقني متخصص + خبرة 5 سنوات، آخر أجل 26/12/2026 https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-02-techniciens-genie-civil-h-f-a-la-societe-al-omrane-rabat-sale-kenitra",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/96c0a184-343a-4d54-8528-7eb634106b60"
   },
   {
@@ -2327,12 +2227,12 @@
   },
   {
    "title": "مساعد تقني من الدرجة الثانية",
-   "organiser": "وزارة التضامن والإدماج الاجتماعي والأسرة",
+   "organiser": "وزارة الأسرة والتنمية الاجتماعية والمساواة",
    "posts": 1,
    "deadline": "2026-12-28T16:00",
    "exam_date": "2027-01-10",
    "reference": "C 45273/26",
-   "note": "ADDED 2026-12-12: verified on emploi-public.ma detail page (live sweep + verbatim re-check); published 11 Dec 2026. Specialty: مصلح مركبات السيارات. الإقليم: جهة الرباط - سلا - القنيطرة (1 منصب). | التقديم عبر: بوابة التشغيل العمومي",
+   "note": "ADDED 2026-12-12: verified on emploi-public.ma detail page (live sweep + verbatim re-check); published 11 Dec 2026. Specialty: مصلح مركبات السيارات. الإقليم: جهة الرباط - سلا - القنيطرة (1 منصب). | التقديم عبر: بوابة التشغيل العمومي | تصحيح 2026-12-13: الجهة المنظمة في صفحة التفاصيل «وزارة الأسرة والتنمية الاجتماعية والمساواة» (تحقق حرفي)؛ عدد المناصب «1»، آخر أجل 28 دجنبر 2026 - 16:00، الكتابي 10 يناير 2027. سطر الإقليم غير ظاهر في حقول صفحة التفاصيل عند إعادة التحقق.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/02708edf-6fe7-44c6-b172-f767b9e11e88"
   },
   {
