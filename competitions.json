@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-13",
- "total_competitions": 229,
- "total_posts": 2539,
+ "snapshot_date": "2026-12-14",
+ "total_competitions": 227,
+ "total_posts": 2537,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -356,16 +356,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e830d906-5b81-4016-877d-1014dbbc48be"
   },
   {
-   "title": "إطار المشتريات و الوسائل العامة",
-   "organiser": "بورتنيت ش.م فرع الوكالة الوطنية للموانئ",
-   "posts": 1,
-   "deadline": "2026-12-13",
-   "exam_date": null,
-   "reference": "C 44989/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 26 Nov 2026. توظيف بموجب عقد؛ لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7ff9a694-22c6-43fc-80ec-c5c23da51529"
-  },
-  {
    "title": "تقني من الدرجة الرابعة - سلم 8",
    "organiser": "إقليم تطوان - زاوية سيدي قاسم",
    "posts": 1,
@@ -484,16 +474,6 @@
    "reference": "C 45011/26",
    "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/80cbfdb9-241a-4dc0-a888-8970632157d7"
-  },
-  {
-   "title": "تقني من الدرجة الثالثة - سلم 9 — كلية العلوم القانونية والسياسية بآسفي — Développement Informatique",
-   "organiser": "جامعة القاضي عياض",
-   "posts": 1,
-   "deadline": "2026-12-13",
-   "exam_date": "2026-12-16",
-   "reference": "C 45018/26",
-   "note": "ADDED 2026-11-29: verified on emploi-public.ma detail page (live sweep + follow-up check 09:14 UTC); published 28 Nov 2026. Specialty: Développement Informatique — كلية العلوم القانونية والسياسية بآسفي. الإيداع الإلكتروني عبر recrutement.enssup.gov.ma. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
   },
   {
    "title": "متصرف من الدرجة الثالثة — سلم 10",
