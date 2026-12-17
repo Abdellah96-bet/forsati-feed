@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-16",
- "total_competitions": 218,
- "total_posts": 2388,
+ "snapshot_date": "2026-12-17",
+ "total_competitions": 221,
+ "total_posts": 2395,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -236,26 +236,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/25522f75-f8e0-4c7c-a1f5-53b57433d5c1"
   },
   {
-   "title": "ممرض من الدرجة الأولى - سلم 10",
-   "organiser": "إقليم طاطا - تزونين",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 44853/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 20 Nov 2026. Specialty: ممرض متعدد التخصصات.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/cc465af9-684d-4b3c-b8c5-1ea6bf70e876"
-  },
-  {
-   "title": "تقني من الدرجة الرابعة - سلم 8",
-   "organiser": "إقليم طاطا - تزونين",
-   "posts": 2,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 44851/26",
-   "note": "ADDED 2026-11-27: verified on emploi-public.ma detail page (live sweep); published 20 Nov 2026. Specialty: الاعلاميات.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f623f168-0cf9-4336-abb7-79c4f7fdb778"
-  },
-  {
    "title": "تقني من الدرجة الرابعة - سلم 8",
    "organiser": "إقليم مولاي يعقوب - عين الشقف",
    "posts": 2,
@@ -286,26 +266,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7e420de1-8966-4368-90fb-d80f4e230cd0"
   },
   {
-   "title": "صيدلي من الدرجة الأولى - سلم 11",
-   "organiser": "وزارة الصحة والحماية الاجتماعية — المديرية الجهوية للصحة والحماية الاجتماعية لجهة الداخلة - وادي الذهب",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": "2026-12-20",
-   "reference": "C 45000/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/32478282-4603-43aa-954e-d392e3e2ff29"
-  },
-  {
-   "title": "طبيب من الدرجة الأولى - سلم 11",
-   "organiser": "وزارة الصحة والحماية الاجتماعية — المديرية الجهوية للصحة والحماية الاجتماعية لجهة الداخلة - وادي الذهب",
-   "posts": 4,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": "2026-12-20",
-   "reference": "C 44999/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/4a766760-a2c7-424b-be18-811cecb52459"
-  },
-  {
    "title": "تقني من الدرجة الرابعة - سلم 8",
    "organiser": "جماعة غياثة الغربية - إقليم تازة",
    "posts": 4,
@@ -314,56 +274,6 @@
    "reference": "C 44993/26",
    "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1590b95f-0f1f-4a26-adcc-4a8fd67eba9f"
-  },
-  {
-   "title": "chargé de suivi administratif et financier des marchés",
-   "organiser": "شركة التنمية الجهوية \"خدمات الشرق\"",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": null,
-   "reference": "C 45009/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026. توظيف بموجب عقد.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/04bb9bbe-f526-499e-8367-53fcd978a477"
-  },
-  {
-   "title": "كاتبة ادارية",
-   "organiser": "شركة التنمية الجهوية \"خدمات الشرق\"",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": null,
-   "reference": "C 45010/26",
-   "note": "ADDED 2026-11-28: verified on emploi-public.ma detail page (live sweep); published 27 Nov 2026. توظيف بموجب عقد.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9be00ebf-522a-4446-a14b-52f163fd026f"
-  },
-  {
-   "title": "مكلف بإعداد أشغال اللجنة الجهوية الموحدة للاستثمار",
-   "organiser": "المركز الجهوي للاستثمار طنجة-تطوان-الحسيمة",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": null,
-   "reference": "C 45027/26",
-   "note": "ADDED 2026-12-01: verified on emploi-public.ma detail page (live sweep); published 30 Nov 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3416d51f-4f4d-44c2-8d89-9bbdfe75f6e6"
-  },
-  {
-   "title": "مكلف(ة) بالمشتريات والتوريدات",
-   "organiser": "شركة حديقة الحيوانات الوطنية",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": null,
-   "reference": "C 45023/26",
-   "note": "ADDED 2026-12-01: verified on emploi-public.ma detail page (live sweep); published 30 Nov 2026. توظيف بموجب عقد.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/bf5f65a4-5c5c-4242-afb9-910a1ce8299e"
-  },
-  {
-   "title": "عون - كاتب",
-   "organiser": "الوكالة الوطنية لتقنين الأنشطة المتعلقة بالقنب الهندي",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45067/26",
-   "note": "ADDED 2026-12-02: verified on emploi-public.ma detail page (live sweep); published 1 Dec 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9403a30b-1029-4e3d-8794-b6d262c72687"
   },
   {
    "title": "رئيس مصلحة",
@@ -434,26 +344,6 @@
    "reference": "C 45052/26",
    "note": "ADDED 2026-12-02: verified on emploi-public.ma detail page (live sweep); published 1 Dec 2026.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0d84b74d-b8dd-42e2-a325-b488d77444fe"
-  },
-  {
-   "title": "متصرف من الدرجة الثانية - سلم 11",
-   "organiser": "وزارة التعليم العالي والبحث العلمي والابتكار",
-   "posts": 1,
-   "deadline": "2026-12-16T16:30",
-   "exam_date": null,
-   "reference": "C 45051/26",
-   "note": "ADDED 2026-12-02: verified on emploi-public.ma detail page (live sweep); published 1 Dec 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/cba82f29-a071-4361-8de6-52b03ebe7104"
-  },
-  {
-   "title": "مهندس دولة من الدرجة الأولى - سلم 11",
-   "organiser": "المدرسة الوطنية للهندسة المعمارية بمكناس",
-   "posts": 1,
-   "deadline": "2026-12-16T15:30",
-   "exam_date": null,
-   "reference": "C 45050/26",
-   "note": "ADDED 2026-12-02: verified on emploi-public.ma detail page (live sweep); published 1 Dec 2026.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b19ab0d3-c105-4f00-8056-2b6c740c45d6"
   },
   {
    "title": "تقني من الدرجة الثالثة - سلم 9 — كلية العلوم بأكادير — Audiovisuel",
@@ -574,16 +464,6 @@
    "reference": "C 45074/26",
    "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | آخر أجل: الساعة غير محددة في البوابة",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/dc0d7553-6696-4153-8ef9-90c8f09df932"
-  },
-  {
-   "title": "مهندس صيانة البنيات التحتية",
-   "organiser": "شركة الدار البيضاء للنقل",
-   "posts": 1,
-   "deadline": "2026-12-16T16:00",
-   "exam_date": null,
-   "reference": "C 45072/26",
-   "note": "ADDED 2026-12-03: verified on emploi-public.ma detail page (live sweep); published 2 Dec 2026. | لا تاريخ كتابي معروض",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/2b0292b9-c4f6-4f63-aa02-5fbfa8abc462"
   },
   {
    "title": "صيدلي من الدرجة الأولى - سلم 11",
@@ -1536,13 +1416,13 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7f3202fc-29f6-480b-97e9-8b9917617f2e"
   },
   {
-   "title": "متصرف من الدرجة الثالثة - سلم 10",
+   "title": "متصرف من الدرجة الثالثة دورة 26 دجنبر 2026",
    "organiser": "جامعة عبد المالك السعدي - تطوان",
    "posts": 1,
    "deadline": "2026-12-23",
    "exam_date": "2026-12-26",
    "reference": "C 45237/26",
-   "note": "ADDED 2026-12-09: verified on emploi-public.ma detail page (live sweep); published 8 Dec 2026. توظيف نظامي؛ دورة 26 دجنبر 2026. | آخر أجل: الساعة غير محددة في البوابة",
+   "note": "ADDED 2026-12-09: verified on emploi-public.ma detail page (live sweep); published 8 Dec 2026. توظيف نظامي؛ دورة 26 دجنبر 2026. | آخر أجل: الساعة غير محددة في البوابة | CORRECTED 2026-12-17: official re-read of the detail main block (verification pass 09:23-09:25 UTC) — portal title is متصرف من الدرجة الثالثة دورة 26 دجنبر 2026 (no scale and no specialty in the portal main block; no separate exam-date field, session 26 Dec 2026 is in the title). Specialty on the official deposit portal recrutement.enssup.gov.ma for this same announcement: اللغة الفرنسية, dépôt 23/12/2026 23:59, concours 26/12/2026. Deadline 23 Dec 2026 (no time on portal), 1 post — unchanged. | التقديم عبر: recrutement.enssup.gov.ma",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/5058ad9a-9fd1-4409-9cac-b248cea43abb"
   },
   {
@@ -1736,13 +1616,13 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7d329ae2-71e6-46ea-b072-be1a09b1f213"
   },
   {
-   "title": "أإطار عال تخصص القانون",
-   "organiser": "الوكالة الجهوية لتنفيذ المشاريع لجهة درعة-تافيلالت",
+   "title": "أإطار عال تخصص قانون حاصل على ماستر في الاستثمار الدولي والتنمية الترابية",
+   "organiser": "الوكالة الحضرية لورزازات زاكورة",
    "posts": 1,
    "deadline": "2026-12-25T16:30",
    "exam_date": null,
    "reference": "C 45260/26",
-   "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 10 Dec 2026. العنوان كما هو مطبوع في البوابة («أإطار»). ورزازات. الإيداع ورقي. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+   "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 10 Dec 2026. العنوان كما هو مطبوع في البوابة («أإطار»). ورزازات. الإيداع ورقي. لا تاريخ كتابي مذكور في صفحة التفاصيل. | CORRECTED 2026-12-17: official re-read of the detail main block (verification pass 09:23-09:25 UTC) — organiser is الوكالة الحضرية لورزازات زاكورة (not الوكالة الجهوية لتنفيذ المشاريع لجهة درعة-تافيلالت) and the full portal title requires ماستر في الاستثمار الدولي والتنمية الترابية. Deadline 25 Dec 2026 16:30, 1 post, no exam date — unchanged.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b63797f7-e215-4e32-8c52-1483e43f2156"
   },
   {
@@ -2184,6 +2064,156 @@
    "reference": "C 45284/26",
    "note": "ADDED 2026-12-16: verified on emploi-public.ma detail page (live sweep 09:00-09:14 UTC); published 15 Dec 2026. Specialty: التعمير.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f69c2e57-cdf6-401b-8be2-3c0d0e8932a8"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "وزارة الداخلية - عمالة إقليم الفقيه بن صالح",
+   "posts": 2,
+   "deadline": "2027-01-03T16:30",
+   "exam_date": "2027-02-14",
+   "reference": "C 45315/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: الهندسة المدنية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9fc6ec70-079b-4127-aef2-63a208e3caac"
+  },
+  {
+   "title": "مهندس معماري من الدرجة الأولى - سلم 11",
+   "organiser": "وزارة الداخلية - عمالة إقليم الفقيه بن صالح",
+   "posts": 1,
+   "deadline": "2027-01-03T16:30",
+   "exam_date": "2027-02-14",
+   "reference": "C 45314/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: الهندسة المعمارية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/13d64d75-1237-4115-bd88-bd5696680077"
+  },
+  {
+   "title": "مهندس دولة من الدرجة الأولى - سلم 11",
+   "organiser": "وزارة الداخلية - عمالة إقليم الفقيه بن صالح",
+   "posts": 1,
+   "deadline": "2027-01-03T16:30",
+   "exam_date": "2027-02-14",
+   "reference": "C 45311/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: الهندسة المدنية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/30661550-6b31-4319-a5a6-6c8f3957e818"
+  },
+  {
+   "title": "تقني(Technicien en Géophysique/Géologie)",
+   "organiser": "المكتب الوطني للهيدروكربورات و المعادن",
+   "posts": 1,
+   "deadline": "2026-12-31",
+   "exam_date": null,
+   "reference": "C 45322/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. لا ساعة محددة ولا تاريخ كتابي في الإعلان. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: econcours.brainman.ma/cmp/ONHYM_2026",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0f33ac28-276b-48fe-a358-664861371873"
+  },
+  {
+   "title": "تقني ميكانيكي",
+   "organiser": "الشركة الوطنية لتسويق البذور \"سوناكوس\"",
+   "posts": 1,
+   "deadline": "2026-12-31T16:30",
+   "exam_date": null,
+   "reference": "C 45319/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. لا تاريخ كتابي مذكور في الإعلان.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/78c531ca-0ee5-4651-952c-f90724fb8df7"
+  },
+  {
+   "title": "مكلف بالتتبع الجهوي - الجهة الشرقية",
+   "organiser": "الشركة المغربية للهندسة السياحية",
+   "posts": 1,
+   "deadline": "2026-12-31T16:30",
+   "exam_date": null,
+   "reference": "C 45318/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. لا تاريخ كتابي مذكور في الإعلان.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0fc70a30-1678-4c00-9c9b-56b43c090d75"
+  },
+  {
+   "title": "تقني تجاري- مهندس فلاحي",
+   "organiser": "الشركة الوطنية لتسويق البذور \"سوناكوس\"",
+   "posts": 1,
+   "deadline": "2026-12-31T16:30",
+   "exam_date": null,
+   "reference": "C 45317/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. لا تاريخ كتابي مذكور في الإعلان.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b2bea26e-01b2-4bd3-9854-5468ad4d7a68"
+  },
+  {
+   "title": "مهندس الصحة والسلامة المهنية والبيئة",
+   "organiser": "الشركة الوطنية لتسويق البذور \"سوناكوس\"",
+   "posts": 1,
+   "deadline": "2027-01-04T16:30",
+   "exam_date": null,
+   "reference": "C 45316/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. لا تاريخ كتابي مذكور في الإعلان.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0c94f555-0d49-49c4-807c-b69fcb915109"
+  },
+  {
+   "title": "تقني من الدرجة الرابعة - سلم 8",
+   "organiser": "إقليم اشتوكة ايت باها - تنالت",
+   "posts": 1,
+   "deadline": "2027-01-08T16:30",
+   "exam_date": "2027-02-07",
+   "reference": "C 45321/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: سياقة العربات، ميكانيك السيارات، مع ضرورة التوفر على رخصة السياقة من صنف C أو D.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b9c2803a-b3a1-4dcf-8b11-5102b5fa7f03"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "إقليم اشتوكة ايت باها - تنالت",
+   "posts": 3,
+   "deadline": "2027-01-08T16:30",
+   "exam_date": "2027-02-07",
+   "reference": "C 45320/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: المعلوميات، الأنظمة المعلوماتية، التنمية المعلوماتية، الشبكات المعلوماتية، تدبير المعلوميات، الهندسة المعلوماتية - الهندسة المدنية، الأشغال العمومية، الأشغال الكبرى، مسير الأشغال.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1e6238a6-b10d-4281-b52a-ebeafa495a2a"
+  },
+  {
+   "title": "ممرض من الدرجة الأولى - سلم 10",
+   "organiser": "إقليم بولمان - المرس",
+   "posts": 1,
+   "deadline": "2027-01-06T16:30",
+   "exam_date": "2027-01-16",
+   "reference": "C 45313/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: ممرض متعدد التخصصات. معلومات إضافية في الإعلان: سيتم الاخذ بعين الاعتبار جميع طلبات الترشيح التي سبق التقدم بها لدى مصالح جماعة المرس اثر نشر القرار.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3ec681e0-ec2a-4a80-b8fb-5b39f555f2a7"
+  },
+  {
+   "title": "تقني من الدرجة الرابعة - سلم 8",
+   "organiser": "إقليم بولمان - المرس",
+   "posts": 4,
+   "deadline": "2027-01-06T16:30",
+   "exam_date": "2027-01-16",
+   "reference": "C 45312/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: الانظمة المعلوماتية،التطوير الرقمي للانظمة،التنمية والشبكات المعلوماتية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1e85161a-b051-4eaa-80a4-93707de8b504"
+  },
+  {
+   "title": "تقني من الدرجة الرابعة - سلم 8",
+   "organiser": "عمالة مكناس - ايت ولال",
+   "posts": 1,
+   "deadline": "2027-01-07T16:30",
+   "exam_date": "2027-01-17",
+   "reference": "C 45309/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: كهرباء الصيانة الصناعية-الكهرباء الصناعية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/79c042d9-1b02-4ed4-adb0-009ad8da50e4"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "عمالة مكناس - ايت ولال",
+   "posts": 2,
+   "deadline": "2027-01-07T16:30",
+   "exam_date": "2027-01-17",
+   "reference": "C 45308/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: الهندسة المدنية-الأشغال العمومية-الأشغال الكبرى-التعمير-البناء.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/760bd7a3-bc34-4aa6-9e15-ba35126c5cd1"
+  },
+  {
+   "title": "تقني من الدرجة الثالثة - سلم 9",
+   "organiser": "إقليم تزنيت - تارسواط",
+   "posts": 2,
+   "deadline": "2027-01-15T16:30",
+   "exam_date": "2027-01-31",
+   "reference": "C 45306/26",
+   "note": "ADDED 2026-12-17: verified on emploi-public.ma detail page (live sweep 09:01-09:22 UTC; verification pass 09:23-09:25 UTC); published 16 Dec 2026. Specialty: التنمية المعلوماتية.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6b682a58-2dc4-4d1f-b417-697edf25daf7"
   }
  ]
 }
