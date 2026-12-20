@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-19",
- "total_competitions": 174,
- "total_posts": 1369,
+ "snapshot_date": "2026-12-20",
+ "total_competitions": 167,
+ "total_posts": 1362,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -266,46 +266,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/93f05bcd-1d7f-461d-acfd-f369745ef026"
   },
   {
-   "title": "مباراة لتوظيف (Formateur en Carrosserie Peinture Automobile-ISMALA (RH 189/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": null,
-   "reference": "C 45111/26",
-   "note": "ADDED 2026-12-04: verified on emploi-public.ma detail page (live sweep); published 3 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b155bc67-0197-43f1-811c-ac5d84fe2ad4"
-  },
-  {
-   "title": "مباراة لتوظيف (Formateur « Chaudronnerie Aéronautique »-ISMALA Nouaceur (RH 188/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": null,
-   "reference": "C 45110/26",
-   "note": "ADDED 2026-12-04: verified on emploi-public.ma detail page (live sweep); published 3 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7c69c86a-cd4e-47ff-bbbc-b234a233924e"
-  },
-  {
-   "title": "مباراة لتوظيف (Formateur « Aérostructure Ajustage Montage »-ISMALA Nouaceur (RH 187/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": null,
-   "reference": "C 45109/26",
-   "note": "ADDED 2026-12-04: verified on emploi-public.ma detail page (live sweep); published 3 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/259763a6-e38e-47f6-8b0d-fe66c1c3829d"
-  },
-  {
-   "title": "مباراة لتوظيف (Chargé de contenu Francophone (RH 186/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": null,
-   "reference": "C 45108/26",
-   "note": "ADDED 2026-12-04: verified on emploi-public.ma detail page (live sweep); published 3 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/ca795888-4340-4383-bb71-6b4b0dd12693"
-  },
-  {
    "title": "مباراة لتوظيف (Gestionnaire de magasin-Assa - Casablanca-Fquih Ben Saleh-Guelmim-Guercif-Lamrija-Larache-Ouled Saleh-Safi (RH 184/2026))",
    "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
    "posts": 10,
@@ -344,26 +304,6 @@
    "reference": "C 45190/26",
    "note": "ADDED 2026-12-05: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. توظيف تعاقدي. إعلان مستقل عن C 44998/26 (نفس العنوان والجهة؛ أجل مختلف). لا تاريخ كتابي مذكور في صفحة التفاصيل.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0086cbc6-ce80-4964-9635-1823ad0c3e86"
-  },
-  {
-   "title": "رئيس مشاريع (F/H)",
-   "organiser": "العمران للشرق (Al Omrane Oriental)",
-   "posts": 1,
-   "deadline": "2026-12-19T16:30",
-   "exam_date": null,
-   "reference": "C 45181/26",
-   "note": "ADDED 2026-12-05: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. توظيف تعاقدي. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/16628a64-323d-4f08-8511-480bfb3f6bb3"
-  },
-  {
-   "title": "أستاذ محاضر من الدرجة أ - سلم 11 — اللغة العربية وديداكتيكها",
-   "organiser": "جامعة مولاي إسماعيل بمكناس",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": "2026-12-23",
-   "reference": "C 45162/26",
-   "note": "ADDED 2026-12-05: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. توظيف نظامي. التخصص: اللغة العربية وديداكتيكها. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/5629c0e3-b204-4f50-acbd-4721de639305"
   },
   {
    "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11 — الطب العام",
@@ -514,16 +454,6 @@
    "reference": "C 45200/26",
    "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6f3815e9-fd4d-483a-b2fd-aefa2b3c371d"
-  },
-  {
-   "title": "Chef du Service Communication Externe",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-19",
-   "exam_date": null,
-   "reference": "RH 185/26",
-   "note": "ADDED 2026-12-07: verified from the official Avis PDF on recrutement.ofppt.ma (Nombre de Poste: 01; deadline 19 Dec 2026 at midnight). Affectation: Direction de la Communication, Siège OFPPT, Casablanca. Portal C reference not yet confirmed — dedup check in next sweep; if found on emploi-public.ma, replace with the C-ref entry. | التقديم عبر: recrutement.ofppt.ma",
-   "source": "https://recrutement.ofppt.ma/offre/3875"
   },
   {
    "title": "مباراة لتوظيف (Formateur Animateur en construction métallique (RH 192/2026))",
