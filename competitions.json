@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-21",
- "total_competitions": 182,
- "total_posts": 1590,
+ "snapshot_date": "2026-12-22",
+ "total_competitions": 155,
+ "total_posts": 1266,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma + gst-rsk.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -256,26 +256,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d167f8e8-882c-4a91-bd84-7161b852d61e"
   },
   {
-   "title": "مباراة لتوظيف (Formateur en Plasturgie-Tanger (RH 191/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-21",
-   "exam_date": null,
-   "reference": "C 45185/26",
-   "note": "ADDED 2026-12-05: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. العدد متحقق أيضًا من إعلان التوظيف الرسمي PDF على recrutement.ofppt.ma (Nombre de Postes : 01). لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.ofppt.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/c91cf758-2fe3-47cd-9a59-da5d0b0836eb"
-  },
-  {
-   "title": "مباراة لتوظيف (Formateur en Chimie et Parachimie-Mohammedia (RH 190/2026",
-   "organiser": "مكتب التكوين المهني وإنعاش الشغل (OFPPT)",
-   "posts": 1,
-   "deadline": "2026-12-21",
-   "exam_date": null,
-   "reference": "C 45183/26",
-   "note": "ADDED 2026-12-05: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. العدد متحقق أيضًا من إعلان التوظيف الرسمي PDF على recrutement.ofppt.ma (Nombre de postes : 01). لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.ofppt.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/4cfc9ca5-e4c7-47cf-8d14-e0f630e38414"
-  },
-  {
    "title": "مستشار الهاتف",
    "organiser": "أطلس اون لاين / الخطوط الملكية المغربية",
    "posts": 30,
@@ -286,106 +266,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0086cbc6-ce80-4964-9635-1823ad0c3e86"
   },
   {
-   "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11 — الطب العام",
-   "organiser": "عمالة فاس - المجلس الإقليمي",
-   "posts": 28,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45201/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/da5ee02e-bbef-4f16-915d-5037ed51afc4"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب بيطري من الدرجة الأولى - سلم 11 — الطب البيطري",
-   "organiser": "عمالة فاس - المجلس الإقليمي",
-   "posts": 4,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45202/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/00d01d90-4293-4af3-8392-6b6ed8f79900"
-  },
-  {
-   "title": "مباراة لتوظيف ممرض من الدرجة الأولى - سلم 10 — ممرض متعدد الاختصاصات",
-   "organiser": "عمالة فاس - المجلس الإقليمي",
-   "posts": 18,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45203/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/13144547-280b-4f05-b6e6-98a6aa2def00"
-  },
-  {
-   "title": "مباراة لتوظيف تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
-   "organiser": "عمالة فاس - المجلس الإقليمي",
-   "posts": 16,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45204/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/dbed6511-5222-4f76-9074-7d257e48eef2"
-  },
-  {
-   "title": "مباراة لتوظيف تقني من الدرجة الثالثة - سلم 9 — ممرض متعدد الاختصاصات",
-   "organiser": "عمالة فاس - المجلس الإقليمي",
-   "posts": 1,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45205/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. | RE-VERIFIED 2026-12-18: field-by-field re-read of the detail main block — organiser عمالة فاس - المجلس الإقليمي, 1 post, deadline 21 Dec 2026 16:30, exam 27 Dec 2026 all match; title substance matches (portal heading تقني من الدرجة الثالثة - سلم 9 + specialty تقني من الدرجة الثالثة ممرض متعدد الاختصاصات). Main block states الترشيح الورقي only — no deposit place and no decision number (no قرار 2349 in the main block). No numeric discrepancy.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1513f7c5-a5a7-4159-a385-8a7f3ef56259"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11 — الطب العام",
-   "organiser": "إقليم العيون - المجلس الإقليمي",
-   "posts": 8,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45206/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/2f326bbb-0889-432b-9f36-f820fcb58aa5"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب بيطري من الدرجة الأولى - سلم 11",
-   "organiser": "إقليم العيون - المجلس الإقليمي",
-   "posts": 3,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45207/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f43d017b-5e35-4a8f-ab0b-bb4fb3d6c31d"
-  },
-  {
-   "title": "مباراة لتوظيف ممرض من الدرجة الأولى - سلم 10 — ممرض متعدد الاختصاصات - صحة الأسرة والصحة المجتمعية",
-   "organiser": "إقليم العيون - المجلس الإقليمي",
-   "posts": 1,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45208/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3a8d7f45-a30a-4ec3-a5ed-33d37226b285"
-  },
-  {
-   "title": "مباراة لتوظيف تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
-   "organiser": "إقليم العيون - المجلس الإقليمي",
-   "posts": 4,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45209/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/99c5c8ff-3deb-43f0-b604-2b9c05075582"
-  },
-  {
-   "title": "مباراة لتوظيف تقني من الدرجة الثالثة - سلم 9 — ممرض متعدد الاختصاصات",
-   "organiser": "إقليم العيون - المجلس الإقليمي",
-   "posts": 4,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45210/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 5 Dec 2026. توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/89184fe2-f2b6-4b00-85bd-663ba01bbdf0"
-  },
-  {
    "title": "مباراة لتوظيف تقني من الدرجة الرابعة - سلم 8 — التنمية المعلوماتية أو الشبكة المعلوماتية",
    "organiser": "إقليم بولمان - الرميلة",
    "posts": 1,
@@ -394,46 +274,6 @@
    "reference": "C 45172/26",
    "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. الترشيحات المودعة بموجب القرار رقم 85 بتاريخ 12 نونبر 2026 تؤخذ بعين الاعتبار.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7694646f-5d9f-460d-9f24-0f6a7d65a2ac"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب بيطري من الدرجة الأولى - سلم 11 — الطب البيطري",
-   "organiser": "عمالة مراكش - المجلس الإقليمي",
-   "posts": 13,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45192/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/c5b806ce-b9b2-4487-974f-034e45df2bb0"
-  },
-  {
-   "title": "مباراة لتوظيف ممرض من الدرجة الأولى - سلم 10 — ممرض متعدد الاختصاصات",
-   "organiser": "عمالة مراكش - المجلس الإقليمي",
-   "posts": 23,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45193/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/823c3a7f-2416-4e8f-8c17-a10bdeeb08b5"
-  },
-  {
-   "title": "مباراة لتوظيف تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
-   "organiser": "عمالة الدارالبيضاء - المجلس الإقليمي",
-   "posts": 3,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45199/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/5472a457-f223-4afa-b60d-04c654fba9c8"
-  },
-  {
-   "title": "مباراة لتوظيف تقني من الدرجة الثالثة - سلم 9 — ممرض متعدد التخصصات",
-   "organiser": "عمالة الدارالبيضاء - المجلس الإقليمي",
-   "posts": 1,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45200/26",
-   "note": "ADDED 2026-12-06: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026 — missed in earlier sweeps (local-authorities section not covered). توظيف نظامي؛ الترشيح ورقي — لا إيداع إلكتروني مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6f3815e9-fd4d-483a-b2fd-aefa2b3c371d"
   },
   {
    "title": "مباراة لتوظيف (Formateur Animateur en construction métallique (RH 192/2026))",
@@ -504,16 +344,6 @@
    "reference": "C 45217/26",
    "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف نظامي؛ التقديم ورقي. | آخر أجل: الساعة غير محددة في البوابة",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d2e50d3b-1e7f-4da8-a052-dc888e6ae58d"
-  },
-  {
-   "title": "مستشار الهاتف",
-   "organiser": "أطلس اون لاين/ الخطوط الملكية المغربية",
-   "posts": 50,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": null,
-   "reference": "C 45227/26",
-   "note": "ADDED 2026-12-08: verified on emploi-public.ma detail page (live sweep); published 7 Dec 2026. توظيف بموجب عقد؛ لا تاريخ كتابي مذكور في صفحة التفاصيل.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9521feab-a07a-44d6-bd78-25eabf2bc6be"
   },
   {
    "title": "مباراة لتوظيف - (01) تقني تخصص: تسيير المقاولات",
@@ -1656,126 +1486,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/5587ddd6-a8ec-49cb-9d2f-2d6e4d4342c1"
   },
   {
-   "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11 — الطب العام",
-   "organiser": "عمالة أكادير اداوتنان - المجلس الإقليمي",
-   "posts": 34,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45169/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b64ba1fb-5f91-40f9-94cc-2f604e7591e1"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب بيطري من الدرجة الأولى - سلم 11 — الطب البيطري",
-   "organiser": "عمالة أكادير اداوتنان - المجلس الإقليمي",
-   "posts": 12,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45170/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/8ee32bf8-1201-4b30-bb56-357fe8ea037a"
-  },
-  {
-   "title": "مباراة لتوظيف ممرض من الدرجة الأولى - سلم 10 — ممرض متعدد الإختصاصات / صحة الأسرة والصحة الجماعاتية",
-   "organiser": "عمالة أكادير اداوتنان - المجلس الإقليمي",
-   "posts": 17,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45173/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/08734a7c-d4fb-48c0-96a8-8cf63e4053ad"
-  },
-  {
-   "title": "مباراة لتوظيف تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
-   "organiser": "عمالة أكادير اداوتنان - المجلس الإقليمي",
-   "posts": 18,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45174/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a63d5c85-4787-44be-b5cb-32a2b99d986b"
-  },
-  {
-   "title": "مباراة لتوظيف تقني من الدرجة الثالثة - سلم 9 — ممرض متعدد التخصصات",
-   "organiser": "عمالة أكادير اداوتنان - المجلس الإقليمي",
-   "posts": 2,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45175/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b50ff8d6-aeb6-4eb9-bbee-fcf85a2e3ec2"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11 — الطب العام",
-   "organiser": "عمالة مراكش - المجلس الإقليمي",
-   "posts": 40,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45191/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b6d35f4e-3e01-43e1-8c6f-a4f02da6e03b"
-  },
-  {
-   "title": "مباراة لتوظيف تقني الصحة من الدرجة الأولى - سلم 10 — الصحة والبيئة",
-   "organiser": "عمالة مراكش - المجلس الإقليمي",
-   "posts": 18,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45194/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/bbe6a01a-d77a-4520-a69c-f15854ec87d2"
-  },
-  {
-   "title": "مباراة لتوظيف تقني من الدرجة الثالثة - سلم 9 — ممرض متعدد الاختصاصات",
-   "organiser": "عمالة مراكش - المجلس الإقليمي",
-   "posts": 11,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45195/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/737668a8-d05e-4153-b1db-7835db2073fe"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب من الدرجة الأولى - سلم 11",
-   "organiser": "عمالة الدارالبيضاء - المجلس الإقليمي",
-   "posts": 12,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45196/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a9cbca9c-d9be-4756-8dbc-2cc898799f64"
-  },
-  {
-   "title": "مباراة لتوظيف طبيب بيطري من الدرجة الأولى - سلم 11",
-   "organiser": "عمالة الدارالبيضاء - المجلس الإقليمي",
-   "posts": 1,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45197/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/a0f3ab2d-763f-4376-82c4-bba492422e90"
-  },
-  {
-   "title": "مباراة لتوظيف ممرض من الدرجة الأولى - سلم 10",
-   "organiser": "عمالة الدارالبيضاء - المجلس الإقليمي",
-   "posts": 10,
-   "deadline": "2026-12-21T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45198/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 4 Dec 2026. موجة مباريات المجالس الإقليمية الصحية (المراجع C45169/26 إلى C45229/26؛ مجموع الموجة 352 منصبًا من صفحات التفاصيل). توظيف نظامي؛ الترشيح ورقي بمكتب ضبط المجلس الإقليمي — لا إيداع إلكتروني مذكور في صفحة التفاصيل. البوابة لا تطبع ساعة الكتابي (التاريخ فقط: 27 دجنبر 2026).",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/1d469726-0e62-43a4-ab69-86aa4809ef28"
-  },
-  {
-   "title": "متصرف من الدرجة الثالثة - سلم 10 — مكلف بالتمدرس (cadre chargé de la scolarité)",
-   "organiser": "مجموعة المعهد العالي للتجارة وإدارة المقاولات (Groupe ISCAE)",
-   "posts": 1,
-   "deadline": "2026-12-21T16:00",
-   "exam_date": null,
-   "reference": "C 45047/26",
-   "note": "ADDED 2026-12-21: verified on emploi-public.ma detail page (live sweep); published 30 Nov 2026. إعلان تصحيحي (avis rectificatif) منشور في صفحة المباراة مدد أجل هذا المنصب وحده إلى 21 دجنبر 2026 على الساعة 16:00 (الأجل الأصلي 14 دجنبر 2026 16:00؛ منصب مكلف بالتسويق والتجاري C 45046/26 بقي في أجله الأصلي). الإعلان التصحيحي غير مؤرخ. الترشيح إلكترونيًا عبر بوابة التشغيل العمومي. صفحة التفاصيل لا تحدد تاريخًا للكتابي.",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/8f0d6214-37ab-49ab-9b3a-7d9333556ec3"
-  },
-  {
    "title": "تقني من الدرجة الثالثة - سلم 9 — الهندسة المدنية، التعمير، الأشغال الكبرى أو البناء",
    "organiser": "إقليم بولمان - الرميلة",
    "posts": 1,
@@ -1824,6 +1534,26 @@
    "reference": "GST-2026-ADMIN-3E",
    "note": "ADDED 2026-12-21: verified on the official GST site www.gst-rsk.ma (live sweep); official notice signed at Rabat 16 Dec 2026, published on the site 17 Dec 2026; NOT published on emploi-public.ma (no C reference). الترشيح حصريًا عبر المنصة الرسمية recrutement.gst-rsk.ma. الكتابي 31 دجنبر 2026 بالمعهد العالي للمهن التمريضية وتقنيات الصحة بالرباط أو كلية الطب والصيدلة بالرباط. الكتابي ابتداءً من 08:00.",
    "source": "https://www.gst-rsk.ma/wp-content/uploads/2026/12/Admin-2eme-Grade-1.pdf"
+  },
+  {
+   "title": "مستشار الهاتف",
+   "organiser": "أطلس أونلاين",
+   "posts": 30,
+   "deadline": "2027-01-04T16:30",
+   "exam_date": null,
+   "reference": "C 45350/26",
+   "note": "ADDED 2026-12-22: verified on emploi-public.ma detail page (live sweep); published 21 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/c26e3a29-5ffe-4339-a219-9769ddbcfe89"
+  },
+  {
+   "title": "تقني في الاستيراد",
+   "organiser": "الشركة الوطنية لتسويق البذور",
+   "posts": 1,
+   "deadline": "2027-01-11T16:30",
+   "exam_date": null,
+   "reference": "C 45349/26",
+   "note": "ADDED 2026-12-22: verified on emploi-public.ma detail page (live sweep); published 21 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل.",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e7ca88c5-5ce1-4fba-88ef-b99cd420ce84"
   }
  ]
 }
