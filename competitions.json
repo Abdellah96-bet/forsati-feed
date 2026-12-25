@@ -1,7 +1,7 @@
 {
- "snapshot_date": "2026-12-24",
- "total_competitions": 157,
- "total_posts": 1301,
+ "snapshot_date": "2026-12-25",
+ "total_competitions": 155,
+ "total_posts": 1291,
  "sources": "emploi-public.ma + recrutement.ofppt.ma + alomrane.gov.ma + gst-rsk.ma — مواقع رسمية فقط",
  "note": "لقطة يومية موثقة من التغذية اليومية لفرصتي. ليست تغذية لحظية. كل رابط منقول حرفياً من الإعلان الرسمي.",
  "competitions": [
@@ -346,46 +346,6 @@
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b954107c-4256-49cf-9b37-e85bb14b63aa"
   },
   {
-   "title": "طبيب من الدرجة الأولى — سلم 11",
-   "organiser": "وزارة الصحة والحماية الاجتماعية — المديرية الجهوية للصحة والحماية الاجتماعية لجهة بني ملال - خنيفرة",
-   "posts": 8,
-   "deadline": "2026-12-24T16:30",
-   "exam_date": "2026-12-27",
-   "reference": "C 45252/26",
-   "note": "ADDED 2026-12-10: verified on emploi-public.ma detail page (live sweep); published 9 Dec 2026. Specialties: الطب العام، طب الأطفال، أمراض النساء والتوليد، الأشعة، طب العيون، التخدير والإنعاش، جراحة العظام والرضوض، الطب النفسي. | التقديم عبر: drh.sante.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/54503bff-579b-45fe-84d0-08d834f28c23"
-  },
-  {
-   "title": "أستاذ محاضر لفائدة الكلية المتعددة التخصصات بالعرائش — Mathématiques Appliquées",
-   "organiser": "جامعة عبد المالك السعدي - تطوان",
-   "posts": 1,
-   "deadline": "2026-12-24",
-   "exam_date": "2026-12-28",
-   "reference": "C 45253/26",
-   "note": "ADDED 2026-12-10: verified on emploi-public.ma detail page (live sweep); published 9 Dec 2026. Specialty: Mathématiques Appliquées. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: recrutement.enssup.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b5705e43-14d0-4e4e-ad24-8080bd71a900"
-  },
-  {
-   "title": "(01) Chargé de Formation (F/H)",
-   "organiser": "مجموعة التهيئة العمران",
-   "posts": 1,
-   "deadline": "2026-12-24",
-   "exam_date": null,
-   "reference": "C 45251/26",
-   "note": "ADDED 2026-12-10: verified on emploi-public.ma detail page (live sweep); published 9 Dec 2026. العمران القابضة، الرباط. توظيف نظامي؛ لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/643da7f2-7c5d-47d2-a36d-9c1f66c4f421"
-  },
-  {
-   "title": "(01) Technicien spécialisé en Génie Civil (F/H)",
-   "organiser": "مجموعة التهيئة العمران",
-   "posts": 1,
-   "deadline": "2026-12-24",
-   "exam_date": null,
-   "reference": "C 45250/26",
-   "note": "ADDED 2026-12-10: verified on emploi-public.ma detail page (live sweep); published 9 Dec 2026. العمران درعة - تافيلالت. توظيف نظامي؛ لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: alomrane.gov.ma",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/caebdcc2-02e1-4c1a-878b-ef2978e95d9b"
-  },
-  {
    "title": "تقني من الدرجة الرابعة - سلم 8",
    "organiser": "إقليم ورزازات - تيديلي",
    "posts": 1,
@@ -494,16 +454,6 @@
    "reference": "C 45257/26",
    "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 10 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: بوابة التشغيل العمومي",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/8e2e14bb-97a6-4bd5-8204-c6d1133d0ae0"
-  },
-  {
-   "title": "جيولوجي",
-   "organiser": "المكتب الوطني للهيدروكاربورات والمعادن",
-   "posts": 2,
-   "deadline": "2026-12-24",
-   "exam_date": null,
-   "reference": "C 45256/26",
-   "note": "ADDED 2026-12-11: verified on emploi-public.ma detail page (live sweep); published 10 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | التقديم عبر: brainman",
-   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0e3b165b-9735-4a38-b669-ceb414f145a5"
   },
   {
    "title": "تقني من الدرجة الثالثة - سلم 9",
@@ -674,16 +624,6 @@
    "reference": "C 45283/26",
    "note": "ADDED 2026-12-15: verified on emploi-public.ma detail page (live sweep 09:00-09:19 UTC); published 14 Dec 2026. لا تاريخ كتابي مذكور في الإعلان.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/65dc519a-4b81-4008-babf-4bbb878ebb3e"
-  },
-  {
-   "title": "(01) Chef de Division Ingénierie de Formation et Développement des Compétences (H/F)",
-   "organiser": "مجموعة التهيئة العمران",
-   "posts": 1,
-   "deadline": "2026-12-24",
-   "exam_date": null,
-   "reference": "ALOM-2026-CHEF-DIVISION-INGENIERIE-FORMATION",
-   "note": "ADDED 2026-12-15: verified on official alomrane.gov.ma detail page (Holding Al Omrane Rabat; dernier délai 24/12/2026; selection modalities by email, no exam date). No emploi-public.ma entry found (live sweep + targeted search 2026-12-15) — site-only entry, correcting the 2026-12-14 note that counted this offer as portal-matched. | آخر أجل: الساعة غير محددة | التقديم عبر: alomrane.gov.ma | RE-VERIFIED 2026-12-18: detail page live (published 09 Décembre 2026; dernier délai 24/12/2026; 1 post). Deposit is online via alomrane.gov.ma (Postuler en ligne, Candidature?offer=553494); email is used to inform preselected candidates of exam/interview date and place — no fixed test date.",
-   "source": "https://alomrane.gov.ma/Carrieres/Avis-de-recrutement-01-chef-de-division-ingenierie-de-formation-et-developpement-des-competences-h-f-holding-al-omrane-rabat"
   },
   {
    "title": "أستاذ محاضر من الدرجة أ - سلم 11 — المعهد الوطني للتهيئة والتعمير بالرباط — العلوم الاقتصادية",
@@ -1574,6 +1514,46 @@
    "reference": "C 45351/26",
    "note": "ADDED 2026-12-24: verified on emploi-public.ma detail page (live sweep); published 23 Dec 2026. الترشيح الورقي.",
    "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b5057e1b-b2fc-4428-9dd3-7539b8585ad4"
+  },
+  {
+   "title": "إطار التسويق والتجارة",
+   "organiser": "شركة الناظور غرب المتوسط",
+   "posts": 1,
+   "deadline": "2027-01-10",
+   "exam_date": null,
+   "reference": "C 45383/26",
+   "note": "ADDED 2026-12-25: verified on emploi-public.ma detail page (live sweep); published 24 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | توظيف بموجب عقد | التقديم عبر: الترشيح الإلكتروني عبر الموقع البريد الإلكتروني",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3a2854e1-50f6-4cb7-9f47-3d98a4c00f02"
+  },
+  {
+   "title": "مهندس تخصص بنايات والطرق والشبكات المختلفة",
+   "organiser": "شركة الناظور غرب المتوسط",
+   "posts": 1,
+   "deadline": "2027-01-10",
+   "exam_date": null,
+   "reference": "C 45382/26",
+   "note": "ADDED 2026-12-25: verified on emploi-public.ma detail page (live sweep); published 24 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة | توظيف بموجب عقد | التقديم عبر: الترشيح الإلكتروني عبر الموقع البريد الإلكتروني",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/76a55a2e-a781-45f1-b59c-2eefbdec0141"
+  },
+  {
+   "title": "مهندس معماري من الدرجة الأولى - سُلمْ 11",
+   "organiser": "الوكالة الحضرية لقلعة السراغنة",
+   "posts": 1,
+   "deadline": "2027-01-13T16:30",
+   "exam_date": null,
+   "reference": "C 45380/26",
+   "note": "ADDED 2026-12-25: verified on emploi-public.ma detail page (live sweep); published 24 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | توظيف نظامي | التقديم عبر: الترشيح الإلكتروني عبر بوابة التشغيل العمومي",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7aad69b7-b12f-42f1-bdd5-d171ff2c4e73"
+  },
+  {
+   "title": "Formateur en tapisserie - Fès (RH 213 2026)",
+   "organiser": "مكتب التكوين المهني وإنعاش الشغل",
+   "posts": 1,
+   "deadline": "2027-01-09",
+   "exam_date": null,
+   "reference": "C 45379/26",
+   "note": "ADDED 2026-12-25: verified on emploi-public.ma detail page (live sweep); published 24 Dec 2026. لا تاريخ كتابي مذكور في صفحة التفاصيل. | آخر أجل: الساعة غير محددة في البوابة؛ إعلان OFPPT الرسمي (RH 213/26، https://recrutement.ofppt.ma/offre/3903) يحدد 09 يناير 2027 عند منتصف الليل، التعيين بفاس، منصب واحد | توظيف نظامي | التقديم عبر: الموقع الرسمي للإدارة https://recrutement.ofppt.ma/",
+   "source": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/05ae0041-73a7-4877-9d15-8294e2e9d45c"
   }
  ]
 }
